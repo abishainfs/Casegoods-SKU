@@ -1,16 +1,22 @@
 # Shop check: casegoods.in vs the SKU catalogue
 
-_Last checked: Fri, 06 Nov 2026 20:58:26 GMT — this page updates automatically every Monday._
+_Last checked: Mon, 30 Nov 2026 13:49:06 GMT — this page updates automatically every Monday._
 
 | | |
 |---|---|
 | Shop products | 31 |
 | Shop variants | 314 |
 | Variants with a SKU | **37** |
-| Variants without a SKU — suggestion ready | 108 confident, 70 to double-check |
-| Variants without a SKU — no suggestion | 99 |
+| Variants without a SKU — suggestion ready | 102 confident, 67 to double-check |
+| Variants without a SKU — no suggestion | 108 |
 
 Full list with a suggested SKU for every variant: **[store-sku-suggestions.csv](store-sku-suggestions.csv)** (opens in Excel / Google Sheets).
+
+## ⚠️ Shop products not found in the catalogue (1)
+
+Their names don't match any catalogue product, so no SKU can be suggested. Rename on the shop or add the product to the catalogue.
+
+- [Dome Up-Light Pendants](https://casegoods.in/products/dome-up-light-copy)
 
 ## Variants where no SKU could be suggested
 
@@ -18,6 +24,7 @@ Usually because the shop and the catalogue name a size or finish differently. Li
 
 - **[Hold Shelf](https://casegoods.in/products/hold-shelf)**: "1174 mm 3" doesn't match any of its 10 sizes; "1174 mm 4" doesn't match any of its 10 sizes; "1174 mm 5" doesn't match any of its 10 sizes; "1174 mm 6" doesn't match any of its 10 sizes; …and 12 more
 - **[Folding Flat Chair](https://casegoods.in/products/folding-flat-chair)**: "Solid" doesn't match any of its sizes (Teak Veneer / Pressed Leather / Slung Leather); "Leather/ Olive Green": Leather finish "Olive Green" could be Green or Olive; "Solid" doesn't match any of its sizes (Teak Veneer / Pressed Leather / Slung Leather)
+- **[Dome Up-Light Pendants](https://casegoods.in/products/dome-up-light-copy)**: product not found in the catalogue
 - **[Dome Up-Light](https://casegoods.in/products/dome-up-light)**: no size shown on the shop; catalogue has 3 sizes
 - **[Seven Tube Light](https://casegoods.in/products/seven-tube-light-h)**: "2 ft" could be 01 (Vertical 2ft) or 04 (Horizontal 2ft); "4 ft" could be 02 (Vertical 4ft) or 05 (Horizontal 4ft); no size shown on the shop; catalogue has 5 sizes
 - **[Fillet Joint Table](https://casegoods.in/products/fillet-joint-table)**: no size shown on the shop; catalogue has 10 sizes
