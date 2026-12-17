@@ -189,5 +189,12 @@
       { "code": "1", "name": "Jute Rope" },
       { "code": "2", "name": "Custom" }
     ]
+  },
+  {
+    "code": "I",
+    "name": "IPS",
+    "finishes": [
+      { "code": "0", "name": "Natural" }
+    ]
   }
 ]
