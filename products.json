@@ -426,6 +426,13 @@
       ]
     },
     {
+      "code": "BIPS",
+      "name": "Bespoke IPS Sofa",
+      "category": "Furniture",
+      "bespoke": true,
+      "sizes": []
+    },
+    {
       "code": "TBK",
       "name": "Topologic Knobs",
       "category": "Hardware",
