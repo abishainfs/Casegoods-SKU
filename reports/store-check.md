@@ -1,6 +1,6 @@
 # Shop check: casegoods.in vs the SKU catalogue
 
-_Last checked: Mon, 30 Nov 2026 13:49:06 GMT — this page updates automatically every Monday._
+_Last checked: Thu, 17 Dec 2026 06:31:07 GMT — this page updates automatically every Monday._
 
 | | |
 |---|---|
@@ -35,8 +35,8 @@ Usually because the shop and the catalogue name a size or finish differently. Li
 - **[Standing Straight Lamp](https://casegoods.in/products/standing-straight-lamp)**: no size shown on the shop; catalogue has 2 sizes
 - **[Building Blocks](https://casegoods.in/products/building-blocks)**: "Blocks" doesn't match any of its sizes ((w/o Holder) / (with Holder))
 
-## Catalogue products not on the shop (30)
+## Catalogue products not on the shop (31)
 
 For information only — not every product is sold online.
 
-DOL (Dīpā Oil Lamp), COD (Chulha Oil Diffuser), BSS (Sanitizer Stand), GML (Gamla), BKN (Bookends), PPM (Pepper Mill), CFT (Chamfer Trays), OTL (Outline Lamp), ART (Art Light), PTL (Pirouette Light), FFTW (Folding Flat Chair Towel Rack), SWT (Stone Wood Table), TPT (Truncated Pyramid Table), AVC (Avasara Chair), AVB (Avasara Bench), APT (Aperture Table), ARS (Array Shelf), DRS (Drift Chair), SPN (Spindle Chair), AMR (Amari Chair), TBK (Topologic Knobs), TWB (Tower Bolt), OFF (Offset), CYL (Cylinder Handle), CFH (Cast and Faced Handle), DHK (Double Dome Knob), BBH (Bamboo Handle), FDT (Floor Drain Trap), CLH (Cast Lever Handles), CNH (Concealed Handles)
+DOL (Dīpā Oil Lamp), COD (Chulha Oil Diffuser), BSS (Sanitizer Stand), GML (Gamla), BKN (Bookends), PPM (Pepper Mill), CFT (Chamfer Trays), OTL (Outline Lamp), ART (Art Light), PTL (Pirouette Light), FFTW (Folding Flat Chair Towel Rack), SWT (Stone Wood Table), TPT (Truncated Pyramid Table), AVC (Avasara Chair), AVB (Avasara Bench), APT (Aperture Table), ARS (Array Shelf), DRS (Drift Chair), SPN (Spindle Chair), AMR (Amari Chair), BIPS (Bespoke IPS Sofa), TBK (Topologic Knobs), TWB (Tower Bolt), OFF (Offset), CYL (Cylinder Handle), CFH (Cast and Faced Handle), DHK (Double Dome Knob), BBH (Bamboo Handle), FDT (Floor Drain Trap), CLH (Cast Lever Handles), CNH (Concealed Handles)
